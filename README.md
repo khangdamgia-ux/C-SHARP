@@ -106,4 +106,7 @@ giao / hoàn thành đơn trên Desktop → khách xem trạng thái đơn cập
 
 | Thành viên | MSSV | Phần phụ trách |
 |---|---|---|
-| Lương Diệu Quang (nhóm trưởng) | 3124411246 | *(cập nhật)* |
+| Lương Diệu Quang (nhóm trưởng) | 3124411246 | Phụ trách tài khoản, giỏ hàng, thanh toán trên Web và các tiện ích giao diện, đăng nhập, tài khoản trên Desktop.|
+| Nguyễn Đạt Mạnh | 3124411162 | Phụ trách kiến trúc, CSDL và các nghiệp vụ khó nhất: giao tác, trừ kho, phân quyền, khung Desktop. |
+| Phạm Quốc Trung | 3124411329 | Phụ trách giao diện Web phần xem và tìm sách, cùng quản lý sách, danh mục, nhà xuất bản trên Desktop. |
+| Đàm Gia Khang | 3124411121 | Phụ trách Domain, dữ liệu mẫu, đơn hàng của tôi trên Web và các màn hình tác giả, khách hàng, tồn kho, báo cáo trên Desktop. |
